@@ -1,0 +1,11 @@
+<p>project works!</p>
+
+<button (click)="fetchProjects()">Fetch Projects</button>
+
+<p *ngIf="errorMessage" style="color: red;">{{ errorMessage }}</p>
+
+<ul>
+  <li *ngFor="let project of projects">
+    {{ project.name }}
+  </li>
+</ul>

@@ -1,0 +1,19 @@
+<h2>Login</h2>
+
+<form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+  <label>
+    Email:
+    <input type="text" formControlName="email" />
+  </label>
+  <br/>
+  <label>
+    Password:
+    <input type="password" formControlName="password" />
+  </label>
+  <br/><br/>
+  <button type="submit" [disabled]="isSubmitting">
+    {{ isSubmitting ? 'Logging in...' : 'Login' }}
+  </button>
+</form>
+
+<p style="color:red">{{ errorMessage }}</p>
